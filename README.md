@@ -32,6 +32,6 @@ Twenty tracks from Revelation 20. The binding of Satan, the thousand-year reign,
 25. King of Kings and Lord of Lords (Rev 19:16) / இராஜாதி இராஜாவும் கர்த்தாதி கர்த்தரும் (வெளி 19:16)
 
 # Published
-GitHub: https://github.com/KJC-DNN/Album135_The_Thousand_Years/releases/tag/134.0.0
-Archive: album-135-the-thousand-years-main-cover
-Zenodo: https://doi.org/10.5281/zenodo.24858979
+1. GitHub: https://github.com/KJC-DNN/Album135_The_Thousand_Years/releases/tag/135.0.0
+2. Archive: album-135-the-thousand-years-main-cover
+3. Zenodo: https://doi.org/10.5281/zenodo.24858979
