@@ -35,3 +35,9 @@ Twenty tracks from Revelation 20. The binding of Satan, the thousand-year reign,
 1. GitHub: https://github.com/KJC-DNN/Album135_The_Thousand_Years/releases/tag/135.0.0
 2. Archive: album-135-the-thousand-years-main-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.24858979
+
+# Instrumental
+## Published
+1. GitHub: https://github.com/KJC-DNN/Album135_Instrumentals_The_Thousand_Years/releases/tag/135.0.0
+2. Archive: album-135-instrumentals-the-thousand-years-cover
+3. Zenodo: https://doi.org/10.5281/zenodo.24887054
